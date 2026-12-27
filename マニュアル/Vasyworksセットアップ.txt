@@ -45,7 +45,7 @@ client_max_body_size 50M;        （Basic Settingsに追加）
 # exit
 
 
-3)PostgraSQLのインストールとデータベース作成
+3)PostgreSQLのインストールとデータベース作成
 # sudo su -      ←rootユーザに変更
 # apt install postgresql-16
 # passwd postgres    ←PostgreSQL用ユーザのパスワード設定、パスワードは任意
@@ -707,12 +707,13 @@ Nginxがうまく動かない時の調査用コマンド
 3.VasyworksDB（データベース構築プロジェクト）のデプロイ
 
 1) web ユーザでサーバにSCPもしくはFTP接続する。
-2) web ユーザのホームディレクトリの/html/vacacancy_model/ を開く
+2) web ユーザのホームディレクトリの/html/vacancy_model/ を開く
 3) db.sqllite3 ファイルがあれば削除する。
 4) vacancy_model プロジェクトの下記をコピーする。
   ※ vacancy_model ディレクトリのsettings.pyのSECRET_KEYはファイルコピーの前に保管しておく。
   ・vacancy_model ディレクトリのsettings.pyとurls.py
   ・rent_db ディレクトリの全て
+  ・static ディレクトリの全て
 5) vacancy_model プロジェクトのvacancy_model ディレクトリのsettings.pyを修正する。
   ・SECRET_KEY='保管しておいたSECRET_KEY'
   ・DEBUG=False
@@ -768,7 +769,7 @@ Nginxがうまく動かない時の調査用コマンド
 4.VasyworksMGR（空室情報データ管理プロジェクト）のデプロイ
 
 1) web ユーザでサーバにSCPもしくはFTP接続する。
-2) web ユーザのホームディレクトリの/html/vacacancy_mgr/ を開く
+2) web ユーザのホームディレクトリの/html/vacancy_mgr/ を開く
 3) db.sqllite3 ファイルがあれば削除する。
 4) vacancy_mgr プロジェクトの下記をコピーする。
   ※ vacancy_mgr ディレクトリのsettings.pyのSECRET_KEYはファイルコピーの前に保管しておく。
@@ -879,7 +880,7 @@ Nginxがうまく動かない時の調査用コマンド
 6.VasyworksAPI（空室情報APIプロジェクト）のデプロイ
 
 1) web ユーザでサーバにSCPもしくはFTP接続する。
-2) web ユーザのホームディレクトリの/html/vacacancy_api/ を開く
+2) web ユーザのホームディレクトリの/html/vacancy_api/ を開く
 3) db.sqllite3 ファイルがあれば削除する。
 4) vacancy_api プロジェクトの下記をコピーする。
   ※ vacancy_api ディレクトリのsettings.pyのSECRET_KEYはファイルコピーの前に保管しておく。
@@ -930,7 +931,7 @@ Nginxがうまく動かない時の調査用コマンド
 7.VasyworksSEARCH（空室情報検索プロジェクト）のデプロイ
 
 1) web ユーザでサーバにSCPもしくはFTP接続する。
-2) web ユーザのホームディレクトリの/html/vacacancy_search/ を開く
+2) web ユーザのホームディレクトリの/html/vacancy_search/ を開く
 3) db.sqllite3 ファイルがあれば削除する。
 4) vacancy_search プロジェクトの下記をコピーする。
   ※ vacancy_search ディレクトリのsettings.pyのSECRET_KEYはファイルコピーの前に保管しておく。
