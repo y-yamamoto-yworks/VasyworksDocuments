@@ -541,12 +541,12 @@ server {
     listen  80; 
     server_name     vasyworks-db.hogehoge.net;        ←空室情報用のURLまたはIPアドレス
     
-    location /static {
-        alias /home/web/html/vacancy_model/static;
+    location /static/ {
+        alias /home/web/html/vacancy_model/static/;
     }
     
-    location /static/admin {
-        alias /home/web/html/vacancy_model/venv/lib/python3.12/site-packages/django/contrib/admin/static/admin;
+    location /static/admin/ {
+        alias /home/web/html/vacancy_model/venv/lib/python3.12/site-packages/django/contrib/admin/static/admin/;
     }
     
     location /robots.txt {
@@ -572,8 +572,8 @@ server {
     listen  80; 
     server_name     vasyworks-mgr.hogehoge.net;        ←空室情報用のURLまたはIPアドレス
     
-    location /static {
-        alias /home/web/html/vacancy_mgr/static;         （変更）
+    location /static/ {
+        alias /home/web/html/vacancy_mgr/static/;         （変更）
     }
     
     location /static/admin{・・・}         （削除）
@@ -596,8 +596,8 @@ server {
     listen  80; 
     server_name     vasyworks-list.hogehoge.net;        ←空室情報用のURLまたはIPアドレス
     
-    location /static {
-        alias /home/web/html/vacancy/static;         （変更）
+    location /static/ {
+        alias /home/web/html/vacancy/static/;         （変更）
     }
     
     location /static/admin{・・・}         （削除）
@@ -620,12 +620,12 @@ server {
     listen  80;
     server_name     vasyworks-api.hogehoge.net;        ←空室情報用のURLまたはIPアドレス
     
-    location /static {
-        alias /home/web/html/vacancy_api/static;         （変更）
+    location /static/ {
+        alias /home/web/html/vacancy_api/static/;         （変更）
     }
     
-    location /static/rest_framework {         （変更）
-        alias /home/web/html/vacancy_api/venv/lib/python3.12/site-packages/rest_framework/static/rest_framework;         （変更）
+    location /static/rest_framework/ {         （変更）
+        alias /home/web/html/vacancy_api/venv/lib/python3.12/site-packages/rest_framework/static/rest_framework/;         （変更）
     }
     
     location /robots.txt {
@@ -645,8 +645,8 @@ server {
     listen  80;
     server_name     vasyworks-search.hogehoge.net;        ←空室情報用のURLまたはIPアドレス
     
-    location /static {
-        alias /home/web/html/vacancy_search/static;         （変更）
+    location /static/ {
+        alias /home/web/html/vacancy_search/static/;         （変更）
     }
     
     location /static/admin{・・・}         （削除）
